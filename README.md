@@ -36,8 +36,7 @@ g++ --version
 1. Clone atau unduh repositori ini, lalu masuk ke foldernya:
 
    ```bash
-   git clone https://github.com/<username>/<nama-repo>.git
-   cd <nama-repo>
+   https://github.com/zaahfrs/IMPLEMENTASI-STRUKTUR-DATA-DAN-ALGORITMA-PADA-SISTEM-MANAJEMEN-INVENTARIS-BARANG-GUDANG-BERBASIS-CPP
    ```
 
 2. Kompilasi file sumber:
