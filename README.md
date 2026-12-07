@@ -219,7 +219,7 @@ Estimasi nilai persediaan : Rp 1457500.00
 - Nilai persediaan = jumlah semua (stok × harga satuan).
 - Barang dengan stok ≤ 5 ditampilkan sebagai daftar stok menipis.
 
-### 8.Keluar
+### 0.Keluar
 
 Menghentikan program. Data terakhir sudah tersimpan di `inventaris.txt`.
 
